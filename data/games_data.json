@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "kpis": {
     "games_watchlist": 19,
     "tier_breakdown": "4 Tier 1 + 10 Tier 2 + 5 Tier 3",
@@ -19,7 +19,7 @@
       "ticker": "TTWO",
       "rating": "Strong Buy",
       "rating_class": "strong-buy",
-      "price": "~$231.96",
+      "price": "~$210.15",
       "target": "$284.80",
       "upside": "+20%",
       "upside_class": "green",
@@ -34,7 +34,7 @@
       "ticker": "CCOEY",
       "rating": "Outperform",
       "rating_class": "buy",
-      "price": "~$14.03",
+      "price": "~$13.94",
       "target": "—",
       "upside": "P/E 20.8x",
       "upside_class": "green",
@@ -49,7 +49,7 @@
       "ticker": "KNAMF",
       "rating": "Buy",
       "rating_class": "buy",
-      "price": "~$139.24",
+      "price": "~$139.25",
       "price_note": "(post-div)",
       "target": "—",
       "upside": "—",
@@ -65,7 +65,7 @@
       "ticker": "NTDOY",
       "rating": "Overweight",
       "rating_class": "overweight",
-      "price": "~$13.48",
+      "price": "~$13.21",
       "target": "~$17.93",
       "upside": "+29%",
       "upside_class": "green",
@@ -80,7 +80,7 @@
       "ticker": "CDR.WA",
       "rating": "Hold",
       "rating_class": "hold",
-      "price": "~295.3 PLN",
+      "price": "~302.0 PLN",
       "target": "198-294 PLN",
       "upside": "—",
       "upside_class": "",
@@ -95,7 +95,7 @@
       "ticker": "SQNXF",
       "rating": "Risk",
       "rating_class": "avoid",
-      "price": "~$21.93",
+      "price": "~$23.71",
       "target": "—",
       "upside": "Caida brutal",
       "upside_class": "red",
@@ -734,7 +734,7 @@
         "date": "2026-11-19",
         "source": "Analysis · Games & Stock",
         "url": "",
-        "title": "GTA VI lanzó hace 24 días",
+        "title": "GTA VI lanzó hace 26 días",
         "body": "Rockstar Games / Take-Two Interactive. Precio de $TTWO al lanzamiento: ~$216.23. Hoy: ~$216.23 (+0.0%)."
       },
       {
@@ -746,7 +746,7 @@
         "date": "2026-09-15",
         "source": "Analysis · Games & Stock",
         "url": "",
-        "title": "Marvel's Wolverine lanzó hace 89 días",
+        "title": "Marvel's Wolverine lanzó hace 91 días",
         "body": "Insomniac Games / Sony. Precio de $SONY al lanzamiento: ~$24.47. Hoy: ~$24.47 (+0.0%)."
       },
       {
@@ -758,7 +758,7 @@
         "date": "2026-04-17",
         "source": "Analysis · Games & Stock",
         "url": "https://www.capcom.co.jp/ir/english/news/",
-        "title": "Pragmata lanzó hace 240 días · CCOEY estable",
+        "title": "Pragmata lanzó hace 242 días · CCOEY estable",
         "body": "La nueva IP de Capcom llegó el 17 abril. CCOEY cotizaba a ~$10.95 ese día y ahora en ~$10.97 (+0.18%). El mercado ya había descontado el lanzamiento: Capcom tiene una cartera suficientemente amplia (Monster Hunter, Resident Evil, Street Fighter) para que una IP nueva no mueva la aguja de forma notable."
       },
       {
@@ -880,7 +880,7 @@
         "date": "2026-11-19",
         "source": "Analysis · Games & Stock",
         "url": "",
-        "title": "GTA VI launched 24 days ago",
+        "title": "GTA VI launched 26 days ago",
         "body": "Rockstar Games / Take-Two Interactive. $TTWO price at launch: ~$216.23. Today: ~$216.23 (+0.0%)."
       },
       {
@@ -892,7 +892,7 @@
         "date": "2026-09-15",
         "source": "Analysis · Games & Stock",
         "url": "",
-        "title": "Marvel's Wolverine launched 89 days ago",
+        "title": "Marvel's Wolverine launched 91 days ago",
         "body": "Insomniac Games / Sony. $SONY price at launch: ~$24.47. Today: ~$24.47 (+0.0%)."
       },
       {
@@ -904,7 +904,7 @@
         "date": "2026-04-17",
         "source": "Analysis · Games & Stock",
         "url": "https://www.capcom.co.jp/ir/english/news/",
-        "title": "Pragmata launched 240 days ago · CCOEY flat",
+        "title": "Pragmata launched 242 days ago · CCOEY flat",
         "body": "Capcom's new IP arrived April 17. CCOEY traded at ~$10.95 that day and sits at ~$10.97 today (+0.18%). The market had already priced the launch in: Capcom's portfolio (Monster Hunter, Resident Evil, Street Fighter) is wide enough that a new IP doesn't move the needle meaningfully."
       },
       {
@@ -1946,6 +1946,10 @@
       {
         "date": "2026-12-13",
         "price": 231.96
+      },
+      {
+        "date": "2026-12-15",
+        "price": 210.15
       }
     ],
     "CCOEY": [
@@ -2880,6 +2884,10 @@
       {
         "date": "2026-12-13",
         "price": 14.03
+      },
+      {
+        "date": "2026-12-15",
+        "price": 13.94
       }
     ],
     "KNAMF": [
@@ -3814,6 +3822,10 @@
       {
         "date": "2026-12-13",
         "price": 139.24
+      },
+      {
+        "date": "2026-12-15",
+        "price": 139.25
       }
     ],
     "NTDOY": [
@@ -4752,6 +4764,10 @@
       {
         "date": "2026-12-13",
         "price": 13.48
+      },
+      {
+        "date": "2026-12-15",
+        "price": 13.21
       }
     ],
     "SQNXF": [
@@ -5690,6 +5706,10 @@
       {
         "date": "2026-12-13",
         "price": 21.93
+      },
+      {
+        "date": "2026-12-15",
+        "price": 23.71
       }
     ],
     "UBSFY": [
@@ -6627,6 +6647,10 @@
       },
       {
         "date": "2026-12-13",
+        "price": 0.8
+      },
+      {
+        "date": "2026-12-15",
         "price": 0.8
       }
     ],
@@ -7566,6 +7590,10 @@
       {
         "date": "2026-12-13",
         "price": 25.39
+      },
+      {
+        "date": "2026-12-15",
+        "price": 25.64
       }
     ],
     "MSFT": [
@@ -8504,6 +8532,10 @@
       {
         "date": "2026-12-13",
         "price": 439.91
+      },
+      {
+        "date": "2026-12-15",
+        "price": 428.19
       }
     ],
     "CDR.WA": [
@@ -9442,6 +9474,10 @@
       {
         "date": "2026-12-13",
         "price": 295.3
+      },
+      {
+        "date": "2026-12-15",
+        "price": 302.0
       }
     ]
   }
