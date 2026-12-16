@@ -19,7 +19,7 @@
       "ticker": "TTWO",
       "rating": "Strong Buy",
       "rating_class": "strong-buy",
-      "price": "~$207.68",
+      "price": "~$201.2",
       "target": "$284.80",
       "upside": "+20%",
       "upside_class": "green",
@@ -34,7 +34,7 @@
       "ticker": "CCOEY",
       "rating": "Outperform",
       "rating_class": "buy",
-      "price": "~$13.72",
+      "price": "~$13.38",
       "target": "—",
       "upside": "P/E 20.8x",
       "upside_class": "green",
@@ -65,7 +65,7 @@
       "ticker": "NTDOY",
       "rating": "Overweight",
       "rating_class": "overweight",
-      "price": "~$12.8",
+      "price": "~$12.75",
       "target": "~$17.93",
       "upside": "+29%",
       "upside_class": "green",
@@ -80,7 +80,7 @@
       "ticker": "CDR.WA",
       "rating": "Hold",
       "rating_class": "hold",
-      "price": "~302.0 PLN",
+      "price": "~293.2 PLN",
       "target": "198-294 PLN",
       "upside": "—",
       "upside_class": "",
@@ -110,7 +110,7 @@
       "ticker": "UBSFY",
       "rating": "Avoid",
       "rating_class": "avoid",
-      "price": "~$0.85",
+      "price": "~$0.82",
       "target": "—",
       "upside": "-34%",
       "upside_class": "red",
@@ -1953,7 +1953,7 @@
       },
       {
         "date": "2026-12-16",
-        "price": 207.68
+        "price": 201.2
       }
     ],
     "CCOEY": [
@@ -2895,7 +2895,7 @@
       },
       {
         "date": "2026-12-16",
-        "price": 13.72
+        "price": 13.38
       }
     ],
     "KNAMF": [
@@ -4783,7 +4783,7 @@
       },
       {
         "date": "2026-12-16",
-        "price": 12.8
+        "price": 12.75
       }
     ],
     "SQNXF": [
@@ -6675,7 +6675,7 @@
       },
       {
         "date": "2026-12-16",
-        "price": 0.85
+        "price": 0.82
       }
     ],
     "SONY": [
@@ -7621,7 +7621,7 @@
       },
       {
         "date": "2026-12-16",
-        "price": 25.16
+        "price": 24.8
       }
     ],
     "MSFT": [
@@ -8567,7 +8567,7 @@
       },
       {
         "date": "2026-12-16",
-        "price": 422.28
+        "price": 424.27
       }
     ],
     "CDR.WA": [
@@ -9513,7 +9513,7 @@
       },
       {
         "date": "2026-12-16",
-        "price": 302.0
+        "price": 293.2
       }
     ]
   }
